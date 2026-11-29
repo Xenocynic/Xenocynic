@@ -70,10 +70,10 @@ Anyway, here's a list of things I like to do:
       <sub><h2>&nbsp;&nbsp;
         today's music recommendation (updates everyday!)
       &nbsp;&nbsp;&nbsp;&nbsp;</h2></sub>
-      <code>> <b> Anonymous </b></code>
+      <code>> <b> You Know What They Do to Guys Like Us in Prison </b></code>
       <br>
       <sub>
-        <code>Three Days Grace</code>
+        <code>My Chemical Romance</code>
       </sub>
       <h1> </h1>
     </td>
