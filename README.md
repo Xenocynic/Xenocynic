@@ -70,10 +70,10 @@ Anyway, here's a list of things I like to do:
       <sub><h2>&nbsp;&nbsp;
         today's music recommendation (updates everyday!)
       &nbsp;&nbsp;&nbsp;&nbsp;</h2></sub>
-      <code>> <b> David De La Hoz </b></code>
+      <code>> <b> Time And Time Again </b></code>
       <br>
       <sub>
-        <code>The Chariot</code>
+        <code>Chronic Future</code>
       </sub>
       <h1> </h1>
     </td>
