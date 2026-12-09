@@ -70,10 +70,10 @@ Anyway, here's a list of things I like to do:
       <sub><h2>&nbsp;&nbsp;
         today's music recommendation (updates everyday!)
       &nbsp;&nbsp;&nbsp;&nbsp;</h2></sub>
-      <code>> <b> He&#039;s a Pirate (From &quot;Pirates of the Caribbean&quot;) </b></code>
+      <code>> <b> Telescope </b></code>
       <br>
       <sub>
-        <code>Taylor Davis</code>
+        <code>Tallah</code>
       </sub>
       <h1> </h1>
     </td>
