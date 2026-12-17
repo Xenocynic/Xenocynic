@@ -70,10 +70,10 @@ Anyway, here's a list of things I like to do:
       <sub><h2>&nbsp;&nbsp;
         today's music recommendation (updates everyday!)
       &nbsp;&nbsp;&nbsp;&nbsp;</h2></sub>
-      <code>> <b> Nero Forte </b></code>
+      <code>> <b> Of Nothing </b></code>
       <br>
       <sub>
-        <code>Slipknot</code>
+        <code>Tallah</code>
       </sub>
       <h1> </h1>
     </td>
