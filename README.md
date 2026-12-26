@@ -70,10 +70,10 @@ Anyway, here's a list of things I like to do:
       <sub><h2>&nbsp;&nbsp;
         today's music recommendation (updates everyday!)
       &nbsp;&nbsp;&nbsp;&nbsp;</h2></sub>
-      <code>> <b> Two Alive Amongst The Dead </b></code>
+      <code>> <b> Prosthetics </b></code>
       <br>
       <sub>
-        <code>Better Lovers</code>
+        <code>Slipknot</code>
       </sub>
       <h1> </h1>
     </td>
