@@ -70,10 +70,10 @@ Anyway, here's a list of things I like to do:
       <sub><h2>&nbsp;&nbsp;
         today's music recommendation (updates everyday!)
       &nbsp;&nbsp;&nbsp;&nbsp;</h2></sub>
-      <code>> <b> Dogfight Over the Trenches </b></code>
+      <code>> <b> Enemy </b></code>
       <br>
       <sub>
-        <code>The Callous Daoboys</code>
+        <code>Nails</code>
       </sub>
       <h1> </h1>
     </td>
