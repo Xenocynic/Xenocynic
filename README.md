@@ -70,10 +70,10 @@ Anyway, here's a list of things I like to do:
       <sub><h2>&nbsp;&nbsp;
         today's music recommendation (updates everyday!)
       &nbsp;&nbsp;&nbsp;&nbsp;</h2></sub>
-      <code>> <b> Enemy </b></code>
+      <code>> <b> Bottomless Pit </b></code>
       <br>
       <sub>
-        <code>Nails</code>
+        <code>Death Grips</code>
       </sub>
       <h1> </h1>
     </td>
